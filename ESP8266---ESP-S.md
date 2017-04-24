@@ -54,6 +54,6 @@ ESP-S模块以最低成本提供最大实用性，为Wi-Fi功能嵌入其他系�
 
 ![https://img.alicdn.com/imgextra/i1/116050204/TB2zmJPoUdnpuFjSZPhXXbChpXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i1/116050204/TB2zmJPoUdnpuFjSZPhXXbChpXa_!!116050204.jpg)
 
-详情，请在百度网盘下载规格说明书：[下载](http://pan.baidu.com/s/1pKMmHU7)
+百度网盘下载规格说明书：[下载](http://pan.baidu.com/s/1pKMmHU7)
 
 模块淘宝购买地址：[购买](https://item.taobao.com/item.htm?spm=a1z10.5-c.w4002-7420481794.38.hieG9d&id=45191846691)
