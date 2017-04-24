@@ -35,16 +35,16 @@ ESP-1模块以最低成本提供最大实用性，为Wi-Fi功能嵌入其他系�
 * 模块尺寸：24.5mm×14mm
 
 应用场景
-* ● 串口透传          
-* ● WiFi探针
-* ● 智能插座、智能灯  
-* ● Mesh网络
-* ● 传感器网络        
-* ● 可穿戴电子产品
-* ● 安全ID标签       
-* ● 无线位置感知
-* ● 无线定位系统信标  
-* ● 工业无线控制
+* 串口透传          
+* WiFi探针
+* 智能插座、智能灯  
+* Mesh网络
+* 传感器网络        
+* 可穿戴电子产品
+* 安全ID标签       
+* 无线位置感知
+* 无线定位系统信标  
+* 工业无线控制
 ![https://img.alicdn.com/imgextra/i4/116050204/TB2ut52mg0kpuFjSspdXXX4YXXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i4/116050204/TB2ut52mg0kpuFjSspdXXX4YXXa_!!116050204.jpg)
 
 百度网盘规格说明书： [下载](http://pan.baidu.com/s/1kVqMWL5)
