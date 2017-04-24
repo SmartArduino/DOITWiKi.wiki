@@ -3,4 +3,4 @@ ESP-F模块支持标准的IEEE802.11 b/g/n/e/i协议以及完整的TCP/IP协议�
     ESP-F模块以最低成本提供最大实用性，为Wi-Fi功能嵌入其他系统提供无限可能。
 ![https://img.alicdn.com/imgextra/i2/116050204/TB2u5Idjt4opuFjSZFLXXX8mXXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i2/116050204/TB2u5Idjt4opuFjSZFLXXX8mXXa_!!116050204.jpg)
 
-为此，我们制作了详细的[规格书下载](https://pan.baidu.com/s/1slWAbtr),请到点击[购买](https://item.taobao.com/item.htm?spm=a1z10.5-c.w4002-7420481794.32.PnJHbn&id=521320554596).
+为此，我们制作了详细的[规格书下载](https://pan.baidu.com/s/1slWAbtr),请到四博智联淘宝官网点击[购买](https://item.taobao.com/item.htm?spm=a1z10.5-c.w4002-7420481794.32.PnJHbn&id=521320554596).
