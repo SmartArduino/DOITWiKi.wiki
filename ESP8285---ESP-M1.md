@@ -1,6 +1,6 @@
-什么是ESP8285?
+## 什么是ESP8285?
 
-ESP8285=ESP8266+1M Flash，使其能耐高温达125摄氏度！且原有ESP8266源码程序可以原封不动移植使用。
+ESP8285=ESP8266+1M Flash，使其能耐高温达**125摄氏度**！且原有ESP8266源码程序**可以原封不动移植使用**。
 ## 产品简介
  ESP-M2模块核心处理器采用高性价比芯片ESP8285。该芯片在较小尺寸封装中集成了增强版的Tensilica’s L106钻石系列32-bit内核处理器，带片上SRAM。ESP8285拥有完整的Wi-Fi网络功能，既能够独立应用，也可以作为从机搭载于其他主机MCU运行。当ESP8285托管应用时，能够直接从外接Flash中启动。内置的高速缓冲存储器有利于提高系统性能，并且优化存储系统。此外ESP8285只需通过SPI/SDIO 接口或I2C/UART口即可作为Wi-Fi适配器，应用到基于任何微控制器的设计中。
 ### 突出优势
@@ -73,4 +73,5 @@ ESP8285=ESP8266+1M Flash，使其能耐高温达125摄氏度！且原有ESP8266�
 ![https://img.alicdn.com/imgextra/i4/116050204/TB2w1jxh84lpuFjy1zjXXcAKpXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i4/116050204/TB2w1jxh84lpuFjy1zjXXcAKpXa_!!116050204.jpg)
 
 M2规格说明书： [下载](http://pan.baidu.com/s/1bpxiWc3)
+
 淘宝购买地址： [购买](https://item.taobao.com/item.htm?spm=a1z10.5-c.w4002-7420481794.26.6iZOpg&id=39305205798)
