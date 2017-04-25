@@ -118,3 +118,11 @@ ESP32 专为移动设备、可穿戴电子产品和物联网（IoT）应用而�
 * 基于GCC 的开源工具链
 
 百度网盘规格书: [下载](https://pan.baidu.com/s/1kV5HVa3)
+
+ESP32开发板：[查看](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP32)
+
+ESP32开发指南：[购买](https://item.taobao.com/item.htm?spm=a1z10.5-c.w4002-7420481794.21.yc71vq&id=542459608596)
+
+ESP32开发板：[购买](https://item.taobao.com/item.htm?spm=a1z10.5-c.w4002-7420481794.21.yc71vq&id=542459608596)
+
+ESP32开发指南源码：[下载](https://pan.baidu.com/s/1kVE40Xx)
