@@ -29,14 +29,14 @@
 * [[Massa chair]]   
 
 ## 坦克小车底盘
-* [[Motors & Servos|Robot--Motors]]
-* [[Assembling Chassis|Robot--Assembling Chassis]]
-* [[Wireless WiFi Tank Car|Robot---Wireless-WiFi-Tank-Car]]  
-* [[Wireless WiFi Video Tank Car|Robot---Wireless-WiFi-Video-Tank-Car]]
+* [[电机/马达|Robot--Motors]]
+* [[安装手册|Robot--Assembling Chassis]]
+* [[无线WiFi小车|Robot---Wireless-WiFi-Tank-Car]]  
+* [[无线WiFi视频小车|Robot---Wireless-WiFi-Video-Tank-Car]]
 
 # 机器人
 * [OnoSW readme](https://github.com/cesarvandevelde/OnoSW/blob/master/readme.md)  
-* [[Humanoid|Robotics-Humanoid]]
-* [[Gripper/Claw|Robotics-Gripper/Claw]]
-* [[Robot Arm|Robotics-Robot Arm]]    
+* [[人形机器人|Robotics-Humanoid]]
+* [[机械手爪子|Robotics-Gripper/Claw]]
+* [[机械臂|Robotics-Robot Arm]]    
 * Visual Programming blocks
