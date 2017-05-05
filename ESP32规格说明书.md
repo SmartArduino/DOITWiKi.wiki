@@ -5,6 +5,8 @@ TTL-WiFi模块基于我司ESP-M2 WiFi模块研发，引出串口TTL、EN、STATE
 
 * 规格说明书：[点击下载](https://pan.baidu.com/s/1cnIxsU)
 
+* 文档涉及的软件：[点击下载](https://pan.baidu.com/s/1kVFRSGJ)
+
 ![https://img.alicdn.com/imgextra/i4/116050204/TB20TyJjNXlpuFjSsphXXbJOXXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i4/116050204/TB20TyJjNXlpuFjSsphXXbJOXXa_!!116050204.jpg)
 ### 特点
 * 完全兼容原有的蓝牙透传模块电气接口和物理接口；
