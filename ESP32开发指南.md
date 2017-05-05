@@ -4,6 +4,8 @@ ESP32 集成了天线开关、射频 balun、功率放大器、低噪放大器�
 
 ### 开发指南
 目前此资料限于纸质版，请到我们官网：[购买开发指南](https://item.taobao.com/item.htm?spm=2013.1.0.0.kOa7Ep&id=548233033229)
+
+开支指南配套源码码：[下载](https://pan.baidu.com/s/1kVE40Xx)
 ![https://img.alicdn.com/imgextra/i1/116050204/TB2zG9dk88lpuFjSspaXXXJKpXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i1/116050204/TB2zG9dk88lpuFjSspaXXXJKpXa_!!116050204.jpg)
 
 ### ESP32开发板
