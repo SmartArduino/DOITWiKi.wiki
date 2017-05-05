@@ -15,7 +15,7 @@
 * [[miniNodeMCU|ESP8266---miniNodeMCU]]
 * [[WiFi Shield|Arduino---WiFi Shield]]  
 * [[ESPduino|Arduino---ESPduino]]  
-* [[2-way&16-way motor&servo shield---2-way&16-way motor&servo shield]]    
+* [[2路电机16路舵机]]    
 * [[ESP32|ESP8266---ESP32]]
 * [[DT-06(TTLtoWiFi)|ESP8266---TTLtoWiFi]]
 
