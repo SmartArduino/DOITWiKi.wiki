@@ -14,3 +14,6 @@ ESP32 集成了天线开关、射频 balun、功率放大器、低噪放大器�
 
 ### ESP32开发板原理图
 [ESP32开发板原理图](https://pan.baidu.com/s/1nvySMJf)
+
+### ESP32模块
+[ESP32模块](https://github.com/SmartArduino/DOITWiKi/wiki/ESP32---ESP32)
