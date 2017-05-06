@@ -8,6 +8,8 @@ ESPduino套件=ESPduino开发板+2路电机16路舵机驱动板。通过下载do
 * 打开APP，连接名为doit_ESP_###的WiFi信号（为NodeMCU板子的信号），并点击“本地模式”，即可本地控制小车。（不需要注册）
 * 使用说明手册：[点击下载](https://pan.baidu.com/s/1pKWy2iJ)
 
+### 注意：默认此套件没有下载小车程序，需要自己下载程序，请点击[ESPduino基本使用手册](https://github.com/SmartArduino/DOITWiKi/wiki/ESPduino基本使用手册),搭建好环境，编译下载固件
+
 ### 常见问题
 
 * 控制距离有多长？
