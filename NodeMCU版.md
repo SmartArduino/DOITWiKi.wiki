@@ -12,10 +12,10 @@ NodeMCU套件=NodeMCU开发板+电机驱动板。既可以通过下载doit版的
 
 * 是否需要下载固件
 
-下载doit官方固件：[固件下载](/？)（默认已经下载好固件，如果没有下载固件，请下载本固件，并转下一步“如何下载固件”）；
+默认已经下载好固件，如果没有下载固件，请下载本固件，并转下一步“如何下载固件”；
 * 如何下载固件
 
-请按照以下说明操作
+* 下载doit官方固件：[固件下载](/？)
 
 ![https://img.alicdn.com/imgextra/i2/116050204/TB2apa5iHtlpuFjSspoXXbcDpXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i2/116050204/TB2apa5iHtlpuFjSspoXXbcDpXa_!!116050204.jpg)
 
