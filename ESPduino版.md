@@ -1,5 +1,5 @@
 ### 简介
-ESPduino套件=ESPduino开发板+2路电机16路舵机驱动板。通过下载doit版的程序固件，就可以通过手机APP WiFi无线控制小车。
+ESPduino套件=ESPduino开发板+2路电机16路舵机驱动板。通过下载doit版的小车程序固件，就可以通过手机APP WiFi无线控制小车。
 
 ### 使用步骤
 
