@@ -1,5 +1,5 @@
 ### 简介
-NodeMCU套件=NodeMCU开发板+电机驱动板。通过下载doit版的程序固件[固件下载方法及固件](？？)，可以通过手机APP控制小车。
+NodeMCU套件=NodeMCU开发板+电机驱动板。通过下载doit版的程序固件（[固件下载方法及固件](？？)），可以通过手机APP控制小车。
 
 ### 使用步骤
 
@@ -8,6 +8,7 @@ NodeMCU套件=NodeMCU开发板+电机驱动板。通过下载doit版的程序固
 * 如何下载固件
 * 安装APP：[Android版APP下载](https://pan.baidu.com/s/1bYkVc6), [iOS版](https://itunes.apple.com/us/app/doit-car/id1072418610?l=zh&ls=1&mt=8)或者在苹果APP store搜doitcar,[Android源码下载](https://github.com/SmartArduino/Doit_Cloud/tree/master/Doit_Wechat_Car/Android%20apk%20source%20Code)
 * 打开APP，连接名为doit_ESP_###的WiFi信号（为NodeMCU板子的信号），并点击“本地模式”，即可本地控制小车。
+* 使用说明手册：[点击下载](https://pan.baidu.com/s/1kU96exh)
 
 
 ![https://img.alicdn.com/imgextra/i2/116050204/TB2apa5iHtlpuFjSspoXXbcDpXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i2/116050204/TB2apa5iHtlpuFjSspoXXbcDpXa_!!116050204.jpg)
