@@ -7,4 +7,5 @@
 
 * S7机械臂安装手册：[点击下载](https://pan.baidu.com/s/1nuY41Wd)
 * S7机械臂官方淘宝：[电机购买](https://item.taobao.com/item.htm?spm=a1z10.3-c.w4002-7420449993.17.Sy1SV5&id=530485070938)
+* S7配套机械爪子：[与S7配套爪子](https://github.com/SmartArduino/DOITWiKi/wiki/Robotics-Gripper-Claw)
 ![https://img.alicdn.com/imgextra/i3/116050204/TB2KE3rnpXXXXb5XpXXXXXXXXXX_!!116050204.jpg](https://img.alicdn.com/imgextra/i3/116050204/TB2KE3rnpXXXXb5XpXXXXXXXXXX_!!116050204.jpg)
