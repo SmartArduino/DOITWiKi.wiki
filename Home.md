@@ -1,4 +1,8 @@
 欢迎来到深圳四博智联科技有限公司官方wiki。
+## 我们是谁
+深圳四博智联科技有限公司成立于2014年，由中科院4名博士联合创立。
+公司专注于开源硬件、物联网领域。基于生活需求和场景的智能硬件信息互动平台，秉承“科技改变生活”的理念，通过智能硬件提升人们的生活品质，让用户更有效地关爱自身健康和家庭生活，让科技真正融入到老百姓的生活中
+![https://img.alicdn.com/imgextra/i4/116050204/TB2ctf8q.hnpuFjSZFpXXcpuXXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i4/116050204/TB2ctf8q.hnpuFjSZFpXXcpuXXa_!!116050204.jpg)
 
 ## 我们能做的
 ![https://img.alicdn.com/imgextra/i2/116050204/TB2i.Ziq5lnpuFjSZFgXXbi7FXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i2/116050204/TB2i.Ziq5lnpuFjSZFgXXbi7FXa_!!116050204.jpg)
