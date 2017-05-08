@@ -10,3 +10,8 @@
 https://itunes.apple.com/us/app/doit-video-car/id1068695561?l=zh&ls=1&mt=8)
 * NodeMCU源码：[点击下载](https://pan.baidu.com/s/1eRVvaBC)
 * doit视频小车视频：[点击观看](http://i.youku.com/i/UMjg3NjY2MDgxMg==/videos?spm=a2hzp.8244740.0.0)
+
+### 常见问题
+* 小车密码：默认密码都是12345678；
+* NodeMCU电压在7-9V，探宝的电压是5V，可以用充电宝供电；
+* NodeMCU套件放在小车面板上，必须用铜柱隔离，以免短路烧毁。
