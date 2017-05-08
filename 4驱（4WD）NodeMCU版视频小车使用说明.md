@@ -42,7 +42,7 @@ http://192.168.2.1:8080/?action=stream
 例如：
   cmd=upload_stat&topic=tank_stat&message=127|255|30|75  表示设备名：tank；左轮速度127，右轮速度255，温度30，湿度75
 
-![https://img.alicdn.com/imgextra/i3/116050204/TB2U4JWc4qK.eBjSZJiXXaOSFXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i3/116050204/TB2U4JWc4qK.eBjSZJiXXaOSFXa_!!116050204.jpg)
+![https://img.alicdn.com/imgextra/i2/116050204/TB2x6BJiwxlpuFjy0FoXXa.lXXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i2/116050204/TB2x6BJiwxlpuFjy0FoXXa.lXXa_!!116050204.jpg)
 
 * 官方淘宝地址：[点击购买](https://item.taobao.com/item.htm?spm=a1z10.3-c.w4002-7420449993.15.uGoa1v&id=45156452122)
 * 使用说明手册：[点击下载](https://pan.baidu.com/s/1slDDQCP)
