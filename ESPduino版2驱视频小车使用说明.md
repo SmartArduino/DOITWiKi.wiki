@@ -9,7 +9,7 @@
 * iOS APP：[iOS手机软件下载](
 https://itunes.apple.com/us/app/doit-video-car/id1068695561?l=zh&ls=1&mt=8)
 或者在手机app store上搜索“doitvideocar”
-* ESPduino源码：[点击下载固件](https://pan.baidu.com/s/1slfNYtJ)
+* ESPduino源码：[点击下载固件](https://pan.baidu.com/s/1slfNYtJ)；[点击下载ESPduino源码](https://pan.baidu.com/s/1i4M14zj)
 * doit视频小车视频：[点击观看](http://i.youku.com/i/UMjg3NjY2MDgxMg==/videos?spm=a2hzp.8244740.0.0)
 
 ### 常见问题
