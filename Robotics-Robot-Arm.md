@@ -12,4 +12,4 @@
 ![https://img.alicdn.com/imgextra/i3/116050204/TB2KE3rnpXXXXb5XpXXXXXXXXXX_!!116050204.jpg](https://img.alicdn.com/imgextra/i3/116050204/TB2KE3rnpXXXXb5XpXXXXXXXXXX_!!116050204.jpg)
 
 ### 常见问题
-* 购买机械臂S7后，可获取源码
+* 购买机械臂S7后，联系客服可获取源码
