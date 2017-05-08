@@ -13,5 +13,5 @@ https://itunes.apple.com/us/app/doit-video-car/id1068695561?l=zh&ls=1&mt=8)
 
 ### 常见问题
 * 小车密码：默认密码都是12345678，名称是：doit_tank；
-* NodeMCU电压在7-9V，探宝的电压是5V，可以用充电宝供电；
-* NodeMCU套件放在小车面板上，必须用铜柱隔离，以免短路烧毁。
+* ESPduino电压在6-18V，探宝的电压是5V，可以用充电宝供电；
+* ESPduino套件放在小车面板上，必须用铜柱隔离，以免短路烧毁。
