@@ -6,3 +6,7 @@
 * [[NodeMCU版]]
 * [[ESPduino版]]
 * [[DT-06版]]
+
+### 4驱控制(大功率控制)
+* [[NodeMCU版]]
+* [[ESPduino版]]
