@@ -13,7 +13,7 @@
 ## 开发板
 * [[NodeMCU|ESP8266---NodeMCU]]  
 * [[miniNodeMCU|ESP8266---miniNodeMCU]]
-* [[WiFi Shield|Arduino---WiFi Shield]]  
+* [[WiFi扩展包Shield|Arduino---WiFi Shield]]  
 * [[ESPduino控制板|Arduino---ESPduino]]  
 * [[2路电机16路舵机驱动板|motor & servo---2way motor & 16way servo ]]
 * [[Grove kit|ESP8266---grove kit]]    
