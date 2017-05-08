@@ -1,5 +1,5 @@
-# 产品简介
-* [[General History|Development History]]  
+# Home
+* [Home](https://github.com/SmartArduino/DOITWiKi/wiki)  
 
 ## WiFi模块
 * [[ESP-F|ESP8266---ESP-F]]  
