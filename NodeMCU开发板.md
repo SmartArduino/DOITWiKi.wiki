@@ -3,5 +3,16 @@ ESP12E DevKit 是深圳四博智联科技有限公司开发的一款基于乐鑫
 
 * 官方淘宝：[电机购买](https://item.taobao.com/item.htm?spm=a1z10.5-c.w4002-7420481794.44.cz1PPd&id=520631988547)
 * 使用规格书: [点击查看](http://nodemcu.doit.am/index.html)
+* NodeMCU原理图：[点击下载](http://bbs.doit.am/forum.php?mod=viewthread&tid=27&extra=page%3D1)
 
 ![https://img.alicdn.com/imgextra/i3/116050204/TB25V17iMxlpuFjSszbXXcSVpXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i3/116050204/TB25V17iMxlpuFjSszbXXcSVpXa_!!116050204.jpg)
+
+### 透传固件
+
+* [固件下载及使用方法](http://bbs.doit.am/forum.php?mod=viewthread&tid=205&extra=page%3D1);
+* [USB_CH340驱动下载](http://bbs.doit.am/forum.php?mod=viewthread&tid=184&extra=page%3D1)
+* [USB_CP2101驱动下载](http://bbs.doit.am/forum.php?mod=viewthread&tid=26&extra=page%3D1)
+* [Lua调试工具](http://bbs.doit.am/forum.php?mod=viewthread&tid=173&extra=page%3D1)
+* [TCP UDP Debugger 网络调试工具](http://bbs.doit.am/forum.php?mod=viewthread&tid=174&extra=page%3D1)
+* [Lua代码编辑工具](http://bbs.doit.am/forum.php?mod=viewthread&tid=17&extra=page%3D1)
+* [ESP8266 乐鑫官方下载工具FLASH_DOWNLOAD_TOOLS ](http://bbs.doit.am/forum.php?mod=viewthread&tid=196&extra=page%3D1)
