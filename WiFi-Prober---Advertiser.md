@@ -8,7 +8,11 @@
 
 * 各种应用场景
 
-各种日常生活小实例，房产租售，餐饮宣传，商场促销，大卖场挥泪甩卖，爱情宣言.......，举不胜数，没有做不到，只有想不到。
+** 各种日常生活小实例；
+** 房产租售，餐饮宣传；
+** 商场促销；
+** 大卖场挥泪甩卖；
+** 爱情宣言.......，举不胜数，没有做不到，只有想不到。
 
 ![https://img.alicdn.com/imgextra/i2/116050204/TB2fbuwapOP.eBjSZFHXXXQnpXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i2/116050204/TB2fbuwapOP.eBjSZFHXXXQnpXa_!!116050204.jpg)
 
