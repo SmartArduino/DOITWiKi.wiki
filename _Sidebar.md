@@ -20,6 +20,7 @@
 * [[Grove kit|ESP8266---grove kit]]    
 * [[ESP32|ESP8266---ESP32]]
 * [[DT-06(TTLtoWiFi)|ESP8266---TTLtoWiFi]]
+* [[ESP32Duino|ESP8266---ESP32Duino]]
 
 ## WiFi探针
 * [[在广告中的应用|WiFi Prober---Advertiser]]
