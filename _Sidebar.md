@@ -29,7 +29,7 @@
 * [[数据采集器|WiFi Prober---data_collector]] 
 
 ## 物联网解决方案
-* [[Massa chair]]
+* [[新风机]]
 * [[Massa chair]]   
 
 ## 坦克小车底盘
