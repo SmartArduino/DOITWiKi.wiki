@@ -16,4 +16,6 @@ ESP8266串口WiFi扩展板是深圳四博智联科技有限公司开发的一款
 * 官方淘宝商城：[点击购买](https://item.taobao.com/item.htm?spm=a1z10.5-c.w4002-7420481794.33.kO4npE&id=520579538566)
 * 使用规格书：[点击下载](https://pan.baidu.com/s/1jIr77RC)
 
+### ESP8266串口透传固件
+串口透传固件下载及使用：[点击下载](http://bbs.doit.am/forum.php?mod=viewthread&tid=183&extra=page%3D1)
 
