@@ -11,3 +11,5 @@ ESP12E Motor Shield 是兼容ESP12E Dev Kit和NodeMCU的一款大电流电机驱
 * 官方淘宝商城：[点击购买](https://item.taobao.com/item.htm?spm=a1z10.3-c.w4002-7420449993.61.FV0fCF&id=45445669492)
 * 使用规格书：[点击下载](http://bbs.doit.am/forum.php?mod=viewthread&tid=13&extra=page%3D1)
 
+![https://img.alicdn.com/imgextra/i2/116050204/TB27nRicVXXXXcJXXXXXXXXXXXX-116050204.jpg](https://img.alicdn.com/imgextra/i2/116050204/TB27nRicVXXXXcJXXXXXXXXXXXX-116050204.jpg)
+
