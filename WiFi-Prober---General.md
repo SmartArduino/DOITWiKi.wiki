@@ -14,9 +14,14 @@
 
 * WiFi资料下载（含文档及手机电脑软件）：[点击下载](https://pan.baidu.com/s/1dFmXZgP)
 * 探针视频：[点击查看](http://v.youku.com/v_show/id_XMTY2NDMzMTk0MA==.html?from=y1.7-1.2)
+
 ### 后台试用
 
 管理平台体验网址 http://tanzhen.doit.am/ 账号：demo@doit.am 密码 000000
+
+### 几个常用网址
+* 探针后台管理系统：http://tz.doit.am/
+* 案例：http://ttl.doit.am/
 
 ![https://img.alicdn.com/imgextra/i4/116050204/TB2xpH9rCVmpuFjSZFFXXcZApXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i4/116050204/TB2xpH9rCVmpuFjSZFFXXcZApXa_!!116050204.jpg)
 
