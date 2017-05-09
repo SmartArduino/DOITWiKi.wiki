@@ -26,7 +26,7 @@
 * [[简介|WiFi Prober---General]]
 * [[在广告中的应用|WiFi Prober---Advertiser]]
 * [[在考勤中的应用|WiFi Prober---Attendance]]
-* [[MAC地址扫描|WiFi Prober---MAC Scanner]] 
+* [[数据采集器|WiFi Prober---data_collector]] 
 
 ## 物联网解决方案
 * [[Massa chair]]
