@@ -1,6 +1,6 @@
 # Home
 * [Home](https://github.com/SmartArduino/DOITWiKi/wiki)
-* [调试工具及驱动]  
+* [[调试工具及驱动]]  
 
 ## WiFi模块
 * [[ESP-F|ESP8266---ESP-F]]  
