@@ -24,10 +24,33 @@ ESP8266串口WiFi扩展板是深圳四博智联科技有限公司开发的一款
 
 可能原因：供电问题。
     解决方法：单独给扩展板供电，用杜邦线接扩展板上的5V/G或者3V3/G，检查是否正常。
+
 可能原因：固件损坏
+
    解决方法：重新烧写固件。烧写固件的方法：http://bbs.doit.am/forum.php?mod ... &extra=page%3D1
+
 * 扩展板上的红灯或蓝灯不亮
 
 可能原因：固件损坏，扩展板的固件正常启动后，红灯常亮，蓝灯在连接到sta或者仅作ap时常亮。具体参考说明书：[点击下载](https://pan.baidu.com/s/1jIr77RC)
+
    解决方法：重新烧写固件。
+* 利用扩展板上传数据到网站
+
+void setup()
+{
+//准备传数据
+  Serial.begin(9600);
+}
+
+void loop()
+{  
+//开始传数据，可以GET或POST
+      Serial.print("GET /abc.php?d=e”);
+     Serial.println(" HTTP/1.1");
+     Serial.println("Host: www.iopet.hk”);
+     Serial.println("Connection: close");
+     Serial.println();
+//结束传数据
+     Serial.flush();
+}
 
