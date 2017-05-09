@@ -12,4 +12,8 @@
 * [ESP-M2  15*12.3超小尺寸，板载天线](https://item.taobao.com/item.htm?spm=a1z10.5-c.w4002-7420481794.26.1xLMhG&id=39305205798)
 * [TP-001自带了USB接口，可买来直接测试](https://item.taobao.com/item.htm?spm=a1z10.5-c.w4002-7420481794.17.mcgHd5&id=547619132129)
 
+* WiFi资料下载（含文档及手机电脑软件）：[点击下载](https://pan.baidu.com/s/1dFmXZgP)
+
 ![https://img.alicdn.com/imgextra/i4/116050204/TB2xpH9rCVmpuFjSZFFXXcZApXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i4/116050204/TB2xpH9rCVmpuFjSZFFXXcZApXa_!!116050204.jpg)
+
+
