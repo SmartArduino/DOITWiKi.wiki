@@ -25,4 +25,8 @@
 
 ![https://img.alicdn.com/imgextra/i4/116050204/TB2xpH9rCVmpuFjSZFFXXcZApXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i4/116050204/TB2xpH9rCVmpuFjSZFFXXcZApXa_!!116050204.jpg)
 
+### 注意
 
+* 探针基本上是配合其他设备一起使用，比如路由器、广告设备等，如此可以将采集到的数据保存下来，或者传给云端，然后在后台进行数据处理和分析。
+
+* 商业合作，请联系李博士：15889758675，微信同手机号码，QQ：114209716。
