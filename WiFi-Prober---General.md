@@ -21,7 +21,7 @@
 
 ### 几个常用网址
 * 探针后台管理系统：http://tz.doit.am/
-* 案例：http://ttl.doit.am/
+* 应用案例：http://ttl.doit.am/
 
 ![https://img.alicdn.com/imgextra/i4/116050204/TB2xpH9rCVmpuFjSZFFXXcZApXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i4/116050204/TB2xpH9rCVmpuFjSZFFXXcZApXa_!!116050204.jpg)
 
