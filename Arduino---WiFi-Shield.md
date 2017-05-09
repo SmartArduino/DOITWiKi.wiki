@@ -13,7 +13,7 @@ ESP8266串口WiFi扩展板是深圳四博智联科技有限公司开发的一款
 更多的Doit串口WiFi模块 扩展板、驱动板资料，可以参考：
 [深圳四博智联科技有限公司官方网址](http://www.doit.am)
 
-### 官方淘宝商城：[点击购买](https://item.taobao.com/item.htm?spm=a1z10.5-c.w4002-7420481794.33.kO4npE&id=520579538566)
-### 使用规格书：[点击下载](https://pan.baidu.com/s/1jIr77RC)
+* 官方淘宝商城：[点击购买](https://item.taobao.com/item.htm?spm=a1z10.5-c.w4002-7420481794.33.kO4npE&id=520579538566)
+* 使用规格书：[点击下载](https://pan.baidu.com/s/1jIr77RC)
 
 
