@@ -23,8 +23,11 @@ ESPduino套件=ESPduino开发板+2路电机16路舵机驱动板。通过下载do
 * 是否需要下载固件
 
 默认没有下载固件（需要客户自己下载固件），请点击[ESPduino基本使用手册](https://github.com/SmartArduino/DOITWiKi/wiki/ESPduino基本使用手册),搭建好环境，编译下载固件；
-* 如何下载固件
 
-* 下载doit官方固件：[固件下载](/？)
+* 下载doit官方固件ESPduino版：[固件下载](http://bbs.doit.am/forum.php?mod=viewthread&tid=208&extra=page%3D1)
+
+* 如何烧写固件：[点击查看](http://bbs.doit.am/forum.php?mod=viewthread&tid=208&extra=page%3D1)
+
+！！！注意，烧写程序时，注意选择和开发板对应的型号，比如，此开发板为ESPduino开发板。
 
 ![https://img.alicdn.com/imgextra/i3/116050204/TB2f4E3XR0kpuFjy1zdXXXuUVXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i3/116050204/TB2f4E3XR0kpuFjy1zdXXXuUVXa_!!116050204.jpg)
