@@ -1,3 +1,7 @@
+## [中文版WiKi](https://github.com/SmartArduino/DOITWiKi/wiki)
+
+## [WiKi for English Version](https://github.com/SmartArduino/SZDOITWiKi/wiki)
+
 欢迎来到深圳四博智联科技有限公司官方wiki。**公司产品有关文档请参考右边相关类目使用**。
 ## 我们是谁
 [深圳四博智联科技有限公司](http://doit.am/)成立于2014年。
