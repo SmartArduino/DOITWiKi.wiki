@@ -6,7 +6,7 @@
 * [[NodeMCU版]]
 * [[ESPduino版]]
 * [[DT-06版]]
-
+* [[WiFi/蓝牙小车]]
 ### 4驱控制(大功率控制)控制套件
 * [[4WD NodeMCU版]]
 * [[4WD ESPduino版]]
