@@ -1,0 +1,47 @@
+ViVi机器人是深圳四博智联科技有限公司基于ESP8266控制器开发的智能机器人。
+
+### 特点：
+
+* 使用目前流行的ESP8266作为控制器，支持STA+AP模式，4MB的非易失性存储空间，使用SPIFFS作为文件系统
+* 通过WiFi控制
+* 提供App，支持Android、iOS设备
+* 低成本高性价比
+* 部分开源（APP除外），适合高校学生，科研项目使用，也适合极客
+* 公司网站: www.doit.am
+* 淘宝购买: https://szdoit.taobao.com/
+
+### 快速开始
+
+1. 下载安装ViVi机器人手机客户端
+
+App支持安卓和iOS设备，从下面链接下载安卓App客户端：
+
+https://play.google.com/store/apps/details?id=jp.doit.scenography&hl=zh_CN
+https://www.pgyer.com/qIYq
+App Store中搜索ViVi Robot可以找到iOS客户端，或者从下面链接跳转安装：
+
+https://itunes.apple.com/us/app/vivi-robot/id1255421040?l=zh&ls=1&mt=8
+注意：当使用iOS版本的App时，请将你的iOS系统更新至最新版本
+
+更多关于该机器人的资料：
+
+http://plen.jp/playground/wiki/tutorials/index.html
+2. 连接机器人
+
+机器人以AP模式启动。当机器人上电后，过大约5秒后会生成WiFi热点。在手机中可以搜索到类似"ViVi-xxxx" 的SSID，将手机连接至该热点。连接密码为12345678xyz。
+
+3. App连接
+
+WiFi连接上后，打开App在搜索页面中按“连接机器人”按钮，即可让App连上机器人。然后可以进入控制、编程页面操作机器人。
+
+### 工具
+
+一些编辑工具可在此下载： https://pan.baidu.com/s/1hsmpobi
+
+### 视频展示
+
+下面视频展示了如何使用该机器人
+
+https://youtu.be/Ei7dzrWdOCQ
+
+https://www.youtube.com/watch?v=xlrA9Pon3Uw&t=28s
