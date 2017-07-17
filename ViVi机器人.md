@@ -18,14 +18,17 @@ App支持安卓和iOS设备，从下面链接下载安卓App客户端：
 
 https://play.google.com/store/apps/details?id=jp.doit.scenography&hl=zh_CN
 https://www.pgyer.com/qIYq
+
 App Store中搜索ViVi Robot可以找到iOS客户端，或者从下面链接跳转安装：
 
 https://itunes.apple.com/us/app/vivi-robot/id1255421040?l=zh&ls=1&mt=8
+
 注意：当使用iOS版本的App时，请将你的iOS系统更新至最新版本
 
 更多关于该机器人的资料：
 
 http://plen.jp/playground/wiki/tutorials/index.html
+
 2. 连接机器人
 
 机器人以AP模式启动。当机器人上电后，过大约5秒后会生成WiFi热点。在手机中可以搜索到类似"ViVi-xxxx" 的SSID，将手机连接至该热点。连接密码为12345678xyz。
@@ -42,6 +45,14 @@ WiFi连接上后，打开App在搜索页面中按“连接机器人”按钮，�
 
 下面视频展示了如何使用该机器人
 
-https://youtu.be/Ei7dzrWdOCQ
+http://v.youku.com/v_show/id_XMjc2OTA5MTk3Mg==.html?spm=a2h0k.8191407.0.0&from=s1.8-1-1.2
 
-https://www.youtube.com/watch?v=xlrA9Pon3Uw&t=28s
+http://v.youku.com/v_show/id_XMjc2OTA5MTY0OA==.html?spm=a2h0k.8191407.0.0&from=s1.8-1-1.2
+
+http://v.youku.com/v_show/id_XMjc2OTA5MDkwOA==.html?spm=a2hzp.8253869.0.0
+
+经典动作视频：
+
+[video1](https://github.com/SmartArduino/viviRobot/blob/master/classicVdieo1.mp4); 
+
+[video2](https://github.com/SmartArduino/viviRobot/blob/master/classicVideo2.mp4).
