@@ -32,11 +32,12 @@ http://plen.jp/playground/wiki/tutorials/index.html
 2. 连接机器人
 
 机器人以AP模式启动。当机器人上电后，过大约5秒后会生成WiFi热点。在手机中可以搜索到类似"ViVi-xxxx" 的SSID，将手机连接至该热点。连接密码为12345678xyz。
+![https://github.com/Nicholas3388/ViVi-Robot/raw/master/images/vivi5.png](https://github.com/Nicholas3388/ViVi-Robot/raw/master/images/vivi5.png)
 
 3. App连接
 
 WiFi连接上后，打开App在搜索页面中按“连接机器人”按钮，即可让App连上机器人。然后可以进入控制、编程页面操作机器人。
-
+![https://github.com/Nicholas3388/ViVi-Robot/raw/master/images/vivi6.png](https://github.com/Nicholas3388/ViVi-Robot/raw/master/images/vivi6.png)
 ### 工具
 
 一些编辑工具可在此下载： https://pan.baidu.com/s/1hsmpobi
