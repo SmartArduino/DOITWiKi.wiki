@@ -9,8 +9,12 @@ ViVi机器人是深圳四博智联科技有限公司基于ESP8266控制器开发
 * 提供App，支持Android、iOS设备
 * 低成本高性价比
 * 部分开源（APP除外），适合高校学生，科研项目使用，也适合极客
-* 公司网站: www.doit.am
-* 淘宝购买: https://szdoit.taobao.com/
+
+### 公司网站: www.doit.am
+
+### 淘宝购买: https://szdoit.taobao.com/
+
+### 安装与调试：[文档下载](http://pan.baidu.com/s/1c1ID7YK)
 
 ### 快速开始
 
