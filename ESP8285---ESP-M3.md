@@ -76,7 +76,7 @@ ESP8285=ESP8266+1M Flash，使其能耐高温达**125摄氏度**！且原有ESP8
 
 
 
-### M3规格说明书: [下载](http://pan.baidu.com/s/1i5bz3i1)
+### M3规格说明书: [下载](https://pan.baidu.com/s/1c4QdeY?qq-pf-to=pcqq.c2c)
 
 ### 官方淘宝购买: [购买](https://item.taobao.com/item.htm?spm=a1z10.5-c.w4002-7420481794.28.5c524e73KA3zW8&id=534328875141)
 
