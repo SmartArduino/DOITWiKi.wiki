@@ -3,6 +3,9 @@
 ## [WiKi for English Version](https://github.com/SmartArduino/SZDOITWiKi/wiki)
 
 欢迎来到深圳四博智联科技有限公司官方wiki。**公司产品有关文档请参考右边相关类目使用**。
+##一些视频
+[点击观看](http://i.youku.com/i/UMjg3NjY2MDgxMg==/videos?spm=a2hzp.8244740.0.0)
+
 ## 我们是谁
 [深圳四博智联科技有限公司](http://doit.am/)成立于2014年。
 公司专注于开源硬件、物联网领域。基于生活需求和场景的智能硬件信息互动平台，秉承“科技改变生活”的理念，通过智能硬件提升人们的生活品质，让用户更有效地关爱自身健康和家庭生活，让科技真正融入到老百姓的生活中。
