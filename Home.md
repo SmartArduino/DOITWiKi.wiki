@@ -5,7 +5,7 @@
 欢迎来到深圳四博智联科技有限公司官方wiki。公司产品主要涵盖以下几个方面：
 * [WiFi 模组](https://github.com/SmartArduino/DOITWiKi/wiki/%E6%89%89%E9%A1%B5);
 * [开发板](https://github.com/SmartArduino/DOITWiKi/wiki/%E6%89%89%E9%A1%B5);
-* [WiFi探针](https://github.com/SmartArduino/DOITWiKi/wiki/%E6%89%89%E9%A1%B5);
+* [WiFi探针](https://github.com/SmartArduino/DOITWiKi/wiki/%E6%8E%A2%E9%92%88%E6%89%89%E9%A1%B5);
 * [物联网解决方案](https://github.com/SmartArduino/DOITWiKi/wiki/%E6%89%89%E9%A1%B5);
 * [智能小车](https://github.com/SmartArduino/DOITWiKi/wiki/%E6%89%89%E9%A1%B5);
 * [机器人](https://github.com/SmartArduino/DOITWiKi/wiki/%E6%89%89%E9%A1%B5);
