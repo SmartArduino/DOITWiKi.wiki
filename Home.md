@@ -1,4 +1,4 @@
-## [中文版WiKi](https://github.com/SmartArduino/DOITWiKi/wiki)
+## [四博智联中文版WiKi](https://github.com/SmartArduino/DOITWiKi/wiki)
 
 ## [WiKi for English Version](https://github.com/SmartArduino/SZDOITWiKi/wiki)
 
