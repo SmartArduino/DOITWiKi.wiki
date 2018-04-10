@@ -1,15 +1,23 @@
-## [四博智联中文版WiKi](https://github.com/SmartArduino/DOITWiKi/wiki)
+## [中文版WiKi](https://github.com/SmartArduino/DOITWiKi/wiki)
 
 ## [WiKi for English Version](https://github.com/SmartArduino/SZDOITWiKi/wiki)
 
-欢迎来到深圳四博智联科技有限公司官方wiki。**公司产品有关文档请参考右边相关类目使用**。
+欢迎来到深圳四博智联科技有限公司官方wiki。公司产品主要涵盖以下几个方面：
+* [WiFi 模组](https://github.com/SmartArduino/DOITWiKi/wiki/%E6%89%89%E9%A1%B5);
+* [开发板](https://github.com/SmartArduino/DOITWiKi/wiki/%E6%89%89%E9%A1%B5);
+* [WiFi探针](https://github.com/SmartArduino/DOITWiKi/wiki/%E6%89%89%E9%A1%B5);
+* [物联网解决方案](https://github.com/SmartArduino/DOITWiKi/wiki/%E6%89%89%E9%A1%B5);
+* [智能小车](https://github.com/SmartArduino/DOITWiKi/wiki/%E6%89%89%E9%A1%B5);
+* [机器人](https://github.com/SmartArduino/DOITWiKi/wiki/%E6%89%89%E9%A1%B5);
+
+详情，请参考**公司产品有关文档请参考右边相关类目使用**。
 
 ##一些视频
 [点击观看](http://i.youku.com/i/UMjg3NjY2MDgxMg==/videos?spm=a2hzp.8244740.0.0)
 
 ## 我们是谁
 [深圳四博智联科技有限公司](http://doit.am/)成立于2014年。
-公司专注于开源硬件、物联网领域。基于生活需求和场景的智能硬件信息互动平台，秉承“科技改变生活”的理念，通过智能硬件提升人们的生活品质，让用户更有效地关爱自身健康和家庭生活，让科技真正融入到老百姓的生活中。
+四海博大，智慧物联。公司专注于开源硬件、物联网领域。基于生活需求和场景的智能硬件信息互动平台，秉承“科技改变生活”的理念，通过智能硬件提升人们的生活品质，让用户更有效地关爱自身健康和家庭生活，让科技真正融入到老百姓的生活中。
 
 ![https://img.alicdn.com/imgextra/i4/116050204/TB2ctf8q.hnpuFjSZFpXXcpuXXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i4/116050204/TB2ctf8q.hnpuFjSZFpXXcpuXXa_!!116050204.jpg)
 
