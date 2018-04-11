@@ -60,12 +60,13 @@ A8:15:4D:5F:BD:36|00:08:22:29:11:4F|02|04|1|-94
 上传的服务器地址：120.25.129.98
 端口：9991
 
-更多固件下载试用：
-http://bbs.doit.am/forum.php?mod=forumdisplay&fid=102
+### 相关下载
+* 更多固件下载试用：http://bbs.doit.am/forum.php?mod=forumdisplay&fid=102
+* 文档及软件下载： [下载](WiFi资料下载（含文档及手机电脑软件）：[点击下载](https://pan.baidu.com/s/1dFmXZgP))
 
 ### 客流统计
 
 如果将服务器ip和端口设置如下，也可以直接用我们提供的客流统计服务
 （使用方法：http://ikeliu.doit.am/）。
 
-https://img.alicdn.com/imgextra/i3/2513449924/TB2nHAJkVuWBuNjSspnXXX1NVXa_!!2513449924.jpg
+![](https://img.alicdn.com/imgextra/i3/2513449924/TB2nHAJkVuWBuNjSspnXXX1NVXa_!!2513449924.jpg)
