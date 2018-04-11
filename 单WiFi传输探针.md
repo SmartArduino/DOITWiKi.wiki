@@ -62,7 +62,7 @@ A8:15:4D:5F:BD:36|00:08:22:29:11:4F|02|04|1|-94
 
 ### 相关下载
 * 更多固件下载试用：http://bbs.doit.am/forum.php?mod=forumdisplay&fid=102
-* 文档及软件下载： [下载](WiFi资料下载（含文档及手机电脑软件）：[点击下载](https://pan.baidu.com/s/1dFmXZgP))
+* 文档及软件下载： [下载](WiFi资料下载（含文档及手机电脑软件）：[点击下载](https://pan.baidu.com/s/1dFmXZgP)
 
 ### 客流统计
 
