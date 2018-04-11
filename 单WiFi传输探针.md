@@ -65,7 +65,7 @@ http://bbs.doit.am/forum.php?mod=forumdisplay&fid=102
 
 ### 客流统计
 
-将服务器ip和端口设置如下，可以直接作用我们提供的客流统计服务。
-使用方法：http://ikeliu.doit.am/
+如果将服务器ip和端口设置如下，也可以直接用我们提供的客流统计服务
+（使用方法：http://ikeliu.doit.am/）。
 
 https://img.alicdn.com/imgextra/i3/2513449924/TB2nHAJkVuWBuNjSspnXXX1NVXa_!!2513449924.jpg
