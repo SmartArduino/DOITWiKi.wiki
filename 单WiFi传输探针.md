@@ -7,7 +7,7 @@ Doit探针（WiFi版）的工作原理是：设备在指定时间内以全频段
 ![](https://img.alicdn.com/imgextra/i2/116050204/TB2qfBLcAfb_uJkSmFPXXcrCFXa_!!116050204.jpg)
 
 ### 温馨提示
-在实际产品时，为了满足不同客户的需求，我们开发了好几款串口WiFi探针，如USB,带插针等,也可以基于我司的[模块]()
+在实际产品时，为了满足不同客户的需求，我们开发了好几款串口WiFi探针，如USB,带插针等,也可以基于我司的[模块](https://github.com/SmartArduino/DOITWiKi/wiki/WiFi%E6%A8%A1%E7%BB%84%E6%89%89%E9%A1%B5)为客户定制不同需求，不同形状的探针开发板或者模块。
 
 ### 购买
 
