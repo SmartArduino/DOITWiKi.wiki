@@ -3,7 +3,7 @@
 
 * 自由度机械臂安装手册：[点击下载](https://pan.baidu.com/s/1YYnwzA-MwgzQ3bPKahOFaA)
 * 机械臂官方淘宝：[电机购买](https://item.taobao.com/item.htm?spm=a1z10.3-c.w4002-7420449993.26.4UkA1I&id=525385492770)
-![https://img.alicdn.com/imgextra/i4/116050204/TB2PgvplVXXXXazXXXXXXXXXXXX_!!116050204.jpg](https://img.alicdn.com/imgextra/i4/116050204/TB2PgvplVXXXXazXXXXXXXXXXXX_!!116050204.jpg)
+![](https://img.alicdn.com/imgextra/i1/116050204/TB20BsKlBDH8KJjy1zeXXXjepXa_!!116050204.jpg)
 
 * S7机械臂安装手册：[点击下载](https://pan.baidu.com/s/1KyPgdF--6M-h32yOAAnUIw)
 * S7机械抓取视频：[电机查看](http://v.youku.com/v_show/id_XMTQ5ODk0NzEyMA==.html?spm=a2hzp.8253869.0.0&from=y1.7-2)
