@@ -7,3 +7,4 @@
 
 ### 其他型号小车
 * [mini T100安装手册]：[下载](https://pan.baidu.com/s/1NCL_gZGoveKWrEgPKg8M0A)；
+* [mini T101安装手册]：[下载](https://pan.baidu.com/s/1J3gk5J4wH81JVMB8r0Bg8Q)；
