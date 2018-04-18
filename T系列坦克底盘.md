@@ -4,3 +4,6 @@
 * 官方淘宝地址：[点击购买](https://szdoit.taobao.com/category-632087373.htm?spm=2013.1.w4010-7420481786.15.TZeKI7&search=y&parentCatId=632087372&parentCatName=%D6%C7%C4%DC%D0%A1%B3%B5&catName=%CC%B9%BF%CB%2F%D0%A1%B3%B5%B5%D7%C5%CC#bd)
 
 ![https://img.alicdn.com/imgextra/i3/116050204/TB2pVW9cCiJ.eBjSspiXXbqAFXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i3/116050204/TB2pVW9cCiJ.eBjSspiXXbqAFXa_!!116050204.jpg)
+
+### 其他型号小车
+* [mini T100安装手册]：[下载](https://pan.baidu.com/s/1NCL_gZGoveKWrEgPKg8M0A)；
