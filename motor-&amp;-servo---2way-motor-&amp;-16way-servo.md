@@ -30,3 +30,10 @@ http://www.doit.am; www.smartarduino.com, www.vvdoit.com
 * Bluetooth: [HC-06](http://vvdoit.com/doit-hc06-hc-06-wireless-serial-4-pin-bluetooth-rf-transceiver-module-rs232-ttl-for-arduino-bluetooth-module-p1292251.html)
 * WiFi board: [DT-06](http://vvdoit.com/doit-dt-06-wireless-wifi-serial-port-transparent-transmission-module-ttl-to-wifi-compatible-with-bluetooth-hc-06-p1291848.html)
 
+### User Manual
+More details, please download the pdf: [download](https://github.com/SmartArduino/ESPboard/blob/master/DataSheetforMotorServo.pdf)
+
+### An example about servo test
+source code: [download](https://github.com/SmartArduino/ESPboard/blob/master/ServoControl.zip)
+
+
