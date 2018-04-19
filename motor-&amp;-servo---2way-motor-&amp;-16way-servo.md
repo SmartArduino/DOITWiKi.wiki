@@ -36,4 +36,9 @@ More details, please download the pdf: [download](https://github.com/SmartArduin
 ### An example about servo test
 source code: [download](https://github.com/SmartArduino/ESPboard/blob/master/ServoControl.zip)
 
+### Note
+* If short VM and VIN, only can control the motor with 6-18V;
+* If short VS and VIN, only can control the servo with 6-18V;
+* If short VM and VIN, and short VS and 5V, then CAN control the 2-way motor (with 6-18V) and 16-way 5V servo at the same time.
+
 
