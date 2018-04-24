@@ -5,7 +5,7 @@
 
 更多的Doit串口WiFi模块扩展板、驱动板资料，可以参考：
 http://www.doit.am及http://www.smartarduino.com。
-![](https://www.taobao.com/view_image.php?spm=2013.1.0.0.7ac7c1b4kdpG4k&pic=HEYVDlpCEghRV1dcWwocCUQFGxVdQUZBVRdaWF1bWlpDUQgGAwZaPTFWA15EJ1VxYWp2TX0DIRkbBSs8YHpJQi0ILEVKXUdECAwCAQQMHQMCDQ==&title=Mi40Ry81R8urxrW0rr%2FaV2lGacy91esgTUFDssm8r7fWzva%2FzcH3v7zH2s2zvMY%3D&version=2&c=MTE2MDUwMjA0&sellerRate=13464&itemId=568020515169&fv=9&shopId=68359216)
+![](https://img.alicdn.com/imgextra/i1/116050204/TB2h22UmHSYBuNjSspiXXXNzpXa_!!116050204.jpg)
 
 ### 技术规格
 基于WiFi技术的实时动态探测仪，要满足跟踪、考勤等多种业务需求，同时应该满足商用无线设备的各项指标，主要内容包括：
