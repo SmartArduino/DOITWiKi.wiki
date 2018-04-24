@@ -6,5 +6,6 @@
 ![https://img.alicdn.com/imgextra/i3/116050204/TB2pVW9cCiJ.eBjSspiXXbqAFXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i3/116050204/TB2pVW9cCiJ.eBjSspiXXbqAFXa_!!116050204.jpg)
 
 ### 其他型号小车
-* [mini T100安装手册]：[下载](https://pan.baidu.com/s/1NCL_gZGoveKWrEgPKg8M0A)；
-* [mini T101安装手册]：[下载](https://pan.baidu.com/s/1J3gk5J4wH81JVMB8r0Bg8Q)；
+* mini T100安装手册：[下载](https://pan.baidu.com/s/1NCL_gZGoveKWrEgPKg8M0A)；
+* T101安装手册：[下载](https://pan.baidu.com/s/1J3gk5J4wH81JVMB8r0Bg8Q)；
+* TP101安装手册：[下载](https://pan.baidu.com/s/1s0woSDQj-M5yVMeVZCb5Zg)
