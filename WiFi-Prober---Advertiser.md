@@ -4,7 +4,7 @@
 
 ### 卖点
 
-* 官方淘宝商城：[点击购买](https://item.taobao.com/item.htm?spm=a1z10.5-c.w4002-7420481794.53.8Swkwg&id=536251957682)
+* 官方淘宝商城：[点击购买](https://szdoit.taobao.com/category-1369329436.htm?spm=a1z10.5-c-s.w5842-18262659636.20.689572b4TUUYKE&search=y&parentCatId=1369066269&parentCatName=WiFi%CC%BD%D5%EB&catName=WiFi%B9%E3%B8%E6%BB%FA#bd)
 
 * 各种应用场景
 
