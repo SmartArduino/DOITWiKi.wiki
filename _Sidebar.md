@@ -33,8 +33,6 @@
 * [[双WiFi传输2.4G和5G探针]]
 * [[GPRS传输探针]]
 * [[WiFi定位]]
-* [[客流统计]]
-* [[简介|WiFi Prober---General]]
 * [[在广告中的应用|WiFi Prober---Advertiser]]
 * [[在考勤中的应用|WiFi Prober---Attendance]]
 * [[数据采集器|WiFi Prober---data_collector]] 
