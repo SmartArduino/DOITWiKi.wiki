@@ -1,3 +1,13 @@
+### 简介
+感谢关注深圳四博智联科技有限公司产品！我公司提供完整的WiFi信号强度采集方案，包括WiFi 信号采集、设备远程管理平台、智能终
+端应用等。
+
+Doit 探针（WiFi 版）是我司专门针对员工考勤、客流统计等需求研发的最新产品。该产品通过抓取2.4G WiFi 信号，分析和统计其信号
+强度和信号特征，实现员工考勤、用户轨迹分析、商场客流热度图、客流量统计、新增客户统计和用户驻留时间等数据分析，辅助商业决策。
+Doit 探针（WiFi 版）的工作原理是：设备在指定时间内以全频段轮询方式采集WiFi 数据包，保存在设备缓存中，随后连接到无线路由
+器，将数据发送到指定服务器，如此周期性工作。在使用前，首先需要对设备进行配置，设置其连接的无线路由器SSID 名称和密码。如有必要，还可以设置其数据上传服务器的地址和端口以及采集周期。
+![](https://img.alicdn.com/imgextra/i3/116050204/TB2M1N7fgmTBuNjy1XbXXaMrVXa_!!116050204.jpg)
+
 ### 考勤新时代
 
 手机APP移动考勤，专业解决复杂排班难题。无需纸质、指纹、脸部识别等繁琐打卡操作，打卡不排队、不怕忘打卡，手机APP就能轻松考勤。
@@ -11,5 +21,6 @@
 * 分公司考勤管理
 * 企业通讯录等
 
-### [官方淘宝商城](https://item.taobao.com/item.htm?spm=a1z10.3-c.w4002-7420449993.21.Ior5TJ&id=531911310428)
-![https://img.alicdn.com/imgextra/i4/116050204/TB2EiCepXXXXXamXpXXXXXXXXXX_!!116050204.png](https://img.alicdn.com/imgextra/i4/116050204/TB2EiCepXXXXXamXpXXXXXXXXXX_!!116050204.png)
+### 使用说明及软件：[下载](https://pan.baidu.com/s/12_1yK_opjO8i2SIFJlGrDg)
+
+### 淘宝商城：[购买](https://szdoit.taobao.com/category-1369341594.htm?spm=2013.1.w5842-18262659628.22.2a7b752aUUBZjU&search=y&parentCatId=1369066269&parentCatName=WiFi%CC%BD%D5%EB&catName=WiFi%BF%BC%C7%DA%BB%FA#bd)
